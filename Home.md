@@ -19,10 +19,21 @@ apres on se recentre sur les messages les plus clairs et intéressant à représ
 1) page info général map :
     1. classement des meilleurs (pays, monde) producteur de biere
     2. Chaque pays un top des meilleurs bière dans l'endroit
-    3. appliquer des filtres par rapport des gouts (%, IBU,...)
+    3. appliquer des filtres par rapport des gouts (%, ,...)
 2) Recherche une biere, un type, range de %
     1. l'évolution des notes
     2. note moyenne
-    3. ...
-
+    3. affichage des notes
+    4. son range mondial
+ 
 Message: si t aimes la bière ou aller et dans se pays quelle bière tu dois boire
+
+
+### Tâches
+
+1. Filtrer le Dataset
+2. 
+
+### liens
+https://leafletjs.com/
+http://rikunert.com/guide_to_beer
