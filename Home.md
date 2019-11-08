@@ -12,7 +12,7 @@ apres on se recentre sur les messages les plus clairs et intéressant à représ
 5. Nombre de brasserie par habitant, m^2
 6. Connaitre le meilleur producteur de bière par pays
 7. Avoir des infos sur les bières (note moyenne, nombre de review,...) par regroupement (continent, pays, region)
-8. Connaitres les notes moyennes par bière et par brasserie.
+8. Connaitre les notes moyennes par bière et par brasserie.
 
 
 
@@ -32,8 +32,20 @@ Message: si t aimes la bière ou aller et dans se pays quelle bière tu dois boi
 ### Tâches
 
 1. Filtrer le Dataset
-2. 
+2. regarder leaflet pour la map
+3. Git lfs
+3.1 "créer git page"
+4. Afficher sur la map par pays le rating avec couleur
+5. Cliquer sur le pays et afficher les infos brute
+6. Modéliser les infos brutes
+7. Selecteur de biere avec nom de biere et afficher info brute
+8. Modéliser les données brute
+9. ajouter filtre (range volume, sytle de biere,etc..)
+10. faire le design de l'app
+11. mettre en ligne
+12. préparer présentation
+
 
 ### liens
-https://leafletjs.com/
-http://rikunert.com/guide_to_beer
+1. https://leafletjs.com/
+2. http://rikunert.com/guide_to_beer
