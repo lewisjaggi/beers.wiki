@@ -49,3 +49,8 @@ Message: si t aimes la bière ou aller et dans se pays quelle bière tu dois boi
 ### liens
 1. https://leafletjs.com/
 2. http://rikunert.com/guide_to_beer
+
+
+### maquette 
+![maquette](https://i.imgur.com/x6VFkrA.png)
+
